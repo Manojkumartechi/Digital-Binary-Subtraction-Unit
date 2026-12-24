@@ -12,6 +12,6 @@
   assign borrow_en = 1'b1;                             //  turn individual output pins on or off during operation
 
   assign difference=((~a) ^ (~b) ^ (~c));              // the negation is done due to the (active low) puch buttons.
-  assign borrow= (((~a)) & (~b)) | (((~a) ^ (~b)) & (~c));
+  assign borrow= ((~(~a)) & (~b)) | ((~(~a) ^ (~b)) & (~c));
 
 endmodule  
